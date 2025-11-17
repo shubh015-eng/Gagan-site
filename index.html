@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>For Gagan 💗</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --pink:#ff4f88;
+    --paper:#fff7fb;
+    --muted:#6b5266;
+  }
+  html,body{height:100%;margin:0;font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial; -webkit-font-smoothing:antialiased;}
+  body{
+    background: radial-gradient(900px 400px at 10% 10%, #fff2f8 0%, rgba(255,236,245,0.9) 12%, #fff7e6 30%, #fff7e6 100%),
+                linear-gradient(180deg,#ffe4f3 0%, #fff7e6 100%);
+    overflow-x:hidden;
+    display:flex;
+    align-items:flex-start;
+    justify-content:center;
+    padding:28px 12px 60px;
+    color:var(--muted);
+  }
+
+  .stage{
+    width:min(460px,96%);
+    max-width:460px;
+    position:relative;
+  }
+
+  /* decorations */
+  .sticker { position:absolute; pointer-events:none; z-index:10; opacity:.95;}
+  .st1{left:6%; top:6%; transform:rotate(-6deg) scale(.92);}
+  .st2{right:6%; top:4%; transform:rotate(10deg) scale(.95);}
+  .st3{left:10%; bottom:6%; transform:rotate(-4deg) scale(.92);}
+
+  /* main card */
+  .card {
+    background: linear-gradient(180deg, var(--paper) 0%, #fff 100%);
+    border-radius:22px;
+    padding:20px;
+    box-shadow: 0 10px 30px rgba(133,63,112,0.10);
+    text-align:center;
+    transform-origin:center;
+    animation:pop .6s cubic-bezier(.2,.9,.2,1) both;
+  }
+  @keyframes pop{
+    0%{ transform: translateY(18px) scale(.98); opacity:0}
+    60%{ transform: translateY(-6px) scale(1.02); opacity:1}
+    100%{ transform: translateY(0) scale(1)}
+  }
+  .small { font-size:13px; color:#b87a9a; letter-spacing:0.6px; margin-bottom:6px;}
+  h1{ margin:6px 0 6px; font-size:22px; color:var(--pink); }
+  p.lead{ margin:0 auto; max-width:360px; color:#6b5266; line-height:1.5; font-size:14px; margin-bottom:14px;}
+
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center;
+    gap:8px; padding:12px 18px; border-radius:999px; cursor:pointer;
+    background:linear-gradient(90deg,var(--pink),#ff7fb0);
+    color:#fff; font-weight:600; border:0; box-shadow: 0 8px 18px rgba(255,79,136,0.22);
+    transform-origin:center; transition:transform .18s ease, box-shadow .18s;
+    text-decoration:none; font-size:15px;
+  }
+  .btn:active{ transform:translateY(2px) scale(.995); }
+  .btn.secondary { background:transparent; color:var(--pink); box-shadow:none; border:1px solid rgba(255,79,136,0.12);}
+
+  /* envelope area */
+  .envelope-wrap{ margin-top:22px; display:flex; flex-direction:column; align-items:center; gap:12px;}
+  .envelope { width:220px; max-width:72%; cursor:pointer; transform-origin:center; transition:transform .28s cubic-bezier(.2,.9,.2,1); }
+  .envelope:active{ transform:scale(.98) translateY(3px); }
+
+  /* letter card */
+  .letter {
+    margin-top:18px;
+    background:linear-gradient(180deg,#fff 0%, #fffefc 100%);
+    border-radius:18px;
+    padding:18px;
+    box-shadow: 0 18px 30px rgba(98,47,78,0.06);
+    opacity:0; transform:translateY(10px) scale(.99);
+    transition: opacity .6s ease, transform .6s cubic-bezier(.2,.9,.2,1);
+  }
+  .letter.show { opacity:1; transform:translateY(0) scale(1); }
+
+  .letter .title{ color:var(--pink); font-weight:700; font-size:18px; margin-bottom:10px;}
+  .letter .body{ color:#5a4455; font-size:15px; line-height:1.7; text-align:left; white-space:pre-wrap; }
+
+  /* music control */
+  .music-btn{
+    position:fixed; right:18px; bottom:18px; z-index:99;
+    width:56px;height:56px;border-radius:999px;
+    display:flex;align-items:center;justify-content:center;
+    background: linear-gradient(180deg,#fff,#ffe9f4);
+    box-shadow:0 8px 22px rgba(128,49,95,0.12);
+    border:1px solid rgba(255,79,136,0.12);
+    cursor:pointer;
+  }
+
+  /* particle canvases */
+  #particles, #confetti { position:absolute; inset:0; pointer-events:none; z-index:4; }
+
+  .reveal {
+    overflow:hidden;
+    display:inline-block;
+    white-space:pre-wrap;
+    max-width:100%;
+  }
+
+  .footer { text-align:center; margin-top:18px; font-size:12px; color:#8f6b83; opacity:.9;}
+
+  @media (max-width:420px){
+    h1{ font-size:20px }
+    .card{ padding:16px; border-radius:18px; }
+    .btn{ padding:10px 14px; font-size:14px; }
+    .envelope { width:62% }
+  }
+</style>
+</head>
+<body>
+
+<div class="stage" id="stage">
+  <!-- decorative stickers -->
+  <div class="sticker st1" aria-hidden="true">
+    <svg width="84" height="84" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="50" cy="50" r="46" fill="#fff1f6" stroke="#ffd0e6" />
+      <g transform="translate(12,12)" fill="#f7c6db">
+        <circle cx="16" cy="18" r="12" />
+        <circle cx="68" cy="18" r="12" />
+        <rect x="10" y="36" width="80" height="46" rx="16" fill="#ffdcdc"/>
+      </g>
+      <path d="M35 60c6 5 24 5 30 0" stroke="#f28fb0" stroke-width="3" stroke-linecap="round"/>
+    </svg>
+  </div>
+
+  <div class="sticker st2" aria-hidden="true">
+    <svg width="92" height="68" viewBox="0 0 120 84" xmlns="http://www.w3.org/2000/svg">
+      <ellipse cx="35" cy="40" rx="26" ry="16" fill="#fff6fb"/>
+      <ellipse cx="62" cy="34" rx="22" ry="14" fill="#fff6fb"/>
+      <circle cx="100" cy="18" r="6" fill="#fff8f9"/>
+      <g fill="#ffd6ea" opacity=".9">
+        <path d="M8 8 L12 20 L2 16 Z"/>
+      </g>
+    </svg>
+  </div>
+
+  <div class="sticker st3" aria-hidden="true">
+    <svg width="72" height="72" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="50" cy="50" r="42" fill="#fff7f9"/>
+      <g fill="#ffd6e9">
+        <path d="M30 36c6-8 24-8 30 0v4h-30v-4z"/>
+      </g>
+      <text x="50" y="58" text-anchor="middle" font-size="20" font-weight="700" fill="#ff4f88">♡</text>
+    </svg>
+  </div>
+
+  <!-- canvases -->
+  <canvas id="particles"></canvas>
+  <canvas id="confetti"></canvas>
+
+  <!-- top card -->
+  <div class="card" role="region" aria-label="intro-card">
+    <div class="small">A Special Note ✨</div>
+    <h1>Hey Princess — Gagan 💕</h1>
+    <p class="lead">I wanted to make you smile today — open the envelope and find a little love letter made just for you.</p>
+    <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
+      <button class="btn" id="openEnvelopeBtn">Open My Heart 💗</button>
+      <a class="btn secondary" href="#letter1" id="skipBtn">Skip</a>
+    </div>
+  </div>
+
+  <!-- envelope area -->
+  <div class="envelope-wrap" id="envelopeArea" style="z-index:2;">
+    <svg class="envelope" id="envelopeSVG" viewBox="0 0 240 180" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <linearGradient id="g1" x1="0" x2="1">
+          <stop offset="0" stop-color="#fff0f7"/>
+          <stop offset="1" stop-color="#fff7ee"/>
+        </linearGradient>
+      </defs>
+      <rect rx="14" x="6" y="18" width="228" height="144" fill="url(#g1)" stroke="#ffd9ec" stroke-width="1"/>
+      <g id="flap" transform-origin="120px 18px">
+        <path d="M12 24 L120 86 L228 24 Z" fill="#ffdfe8" stroke="#ffb8d0" stroke-width="1.2"/>
+      </g>
+      <g id="seal" transform="translate(96,44)">
+        <circle cx="24" cy="50" r="18" fill="#ff4f88"/>
+        <text x="24" y="56" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">♡</text>
+      </g>
+
+      <!-- sparkles -->
+      <g opacity="0.9">
+        <circle cx="32" cy="36" r="4" fill="#ffe9f2"/>
+        <circle cx="200" cy="34" r="3" fill="#fff8f9"/>
+      </g>
+    </svg>
+
+    <div style="font-size:13px;color:#b67aa1;">A special envelope for you</div>
+    <button class="btn" id="openBtn" style="margin-top:8px;">Special Delivery ✿</button>
+  </div>
+
+  <!-- letters -->
+  <div id="letter1" class="letter" role="region" aria-label="love-letter-1">
+    <div class="title">A Love Letter 💌 — Part 1</div>
+    <div class="body reveal" id="letterText1"><strong>My dearest Gagan,</strong>
+
+Every moment with you feels like a small piece
+of magic wrapped in softness.
+You are the smile I look for in the middle
+of chaos, the warmth I return to after long days,
+and the gentle reason my heart beats a little faster.
+
+<strong>With all my heart — always yours. 💕</strong>
+    </div>
+    <div style="display:flex;justify-content:center;margin-top:14px;">
+      <a class="btn" href="#" id="toPart2">Open Next ✧</a>
+    </div>
+  </div>
+
+  <div id="letter2" class="letter" role="region" aria-label="love-letter-2" style="margin-top:18px;">
+    <div class="title">A Love Letter 💌 — Part 2</div>
+    <div class="body reveal" id="letterText2">    
+My sweetest Gagan,
+
+You light up my ordinary days in the most beautiful ways.
+I keep small memories with you in my pocket — your laugh, your soft words,
+and how safe I feel when we are together. I promise to hold them close.
+    </div>
+    <div style="display:flex;justify-content:center;margin-top:14px;">
+      <a class="btn" href="#" id="toPart3">Open Final ✧</a>
+    </div>
+  </div>
+
+  <div id="letter3" class="letter" role="region" aria-label="love-letter-3" style="margin-top:18px;">
+    <div class="title">A Love Letter 💌 — Part 3</div>
+    <div class="body reveal" id="letterText3">    
+My forever love, Gagan,
+
+This is the ending and the beginning — I choose you forever.
+Thank you for being you.
+    </div>
+    <div style="display:flex;justify-content:center;margin-top:14px;">
+      <a class="btn" href="#" id="finishBtn">Finish ✧</a>
+    </div>
+  </div>
+
+  <div class="footer">Made with lots of love 💗</div>
+</div>
+
+<!-- external (local) audio files -- place music1.mp3 / music2.mp3 / music3.mp3 in same folder -->
+<audio id="a1" preload="auto" src="music1.mp3"></audio>
+<audio id="a2" preload="auto" src="music2.mp3"></audio>
+<audio id="a3" preload="auto" src="music3.mp3"></audio>
+
+<!-- music control -->
+<button class="music-btn" id="musicBtn" title="Play / Pause music" aria-label="music control">
+  <svg id="musicIcon" width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M9 17.5V5.5L18 3V15.5" stroke="#ff4f88" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M19 19.5C19 20.328 18.328 21 17.5 21C16.672 21 16 20.328 16 19.5C16 18.672 16.672 18 17.5 18C18.328 18 19 18.672 19 19.5Z" fill="#ff4f88"/>
+  </svg>
+</button>
+
+<script>
+/* DOM refs */
+const openEnvelopeBtn = document.getElementById('openEnvelopeBtn');
+const openBtn = document.getElementById('openBtn');
+const envelopeSVG = document.getElementById('envelopeSVG');
+const letter1 = document.getElementById('letter1');
+const letter2 = document.getElementById('letter2');
+const letter3 = document.getElementById('letter3');
+const a1 = document.getElementById('a1');
+const a2 = document.getElementById('a2');
+const a3 = document.getElementById('a3');
+const musicBtn = document.getElementById('musicBtn');
+let currentAudio = null;
+let playing = false;
+
+/* Canvas sizing */
+const particlesCanvas = document.getElementById('particles');
+const confettiCanvas = document.getElementById('confetti');
+function fitCanvas(c){ c.width = c.clientWidth; c.height = c.clientHeight; }
+fitCanvas(particlesCanvas); fitCanvas(confettiCanvas);
+window.addEventListener('resize', ()=>{ fitCanvas(particlesCanvas); fitCanvas(confettiCanvas); });
+
+/* Floating hearts (lightweight) */
+const pc = particlesCanvas.getContext('2d');
+let hearts = [];
+function createHearts(){
+  hearts = [];
+  const count = Math.max(8, Math.floor(particlesCanvas.width/40));
+  for(let i=0;i<count;i++){
+    hearts.push({ x: Math.random()*particlesCanvas.width, y: particlesCanvas.height + Math.random()*200, s: 8+Math.random()*14, vx: -0.2 + Math.random()*0.4, vy: -0.4 - Math.random()*0.6, rot: Math.random()*Math.PI*2, rotV: (-0.01+Math.random()*0.02), alpha: 0.5+Math.random()*0.6 });
+  }
+}
+function drawHearts(){ pc.clearRect(0,0,particlesCanvas.width,particlesCanvas.height); for(let h of hearts){ h.x += h.vx; h.y += h.vy; h.rot += h.rotV; pc.save(); pc.translate(h.x,h.y); pc.rotate(h.rot); pc.globalAlpha = h.alpha; pc.fillStyle = "rgba(255,79,136,0.95)"; pc.beginPath(); pc.moveTo(0,0); pc.bezierCurveTo(-h.s/2,-h.s, -h.s*1.1, h.s*0.2, 0, h.s); pc.bezierCurveTo(h.s*1.1,h.s*0.2, h.s/2,-h.s, 0,0); pc.fill(); pc.restore(); if(h.y < -40 || h.x < -60 || h.x > particlesCanvas.width+60){ h.x = Math.random()*particlesCanvas.width; h.y = particlesCanvas.height + 40 + Math.random()*120; h.vx = -0.2 + Math.random()*0.4; h.vy = -0.4 - Math.random()*0.6; } } }
+createHearts(); setInterval(drawHearts, 40);
+
+/* Confetti */
+const cc = confettiCanvas.getContext('2d');
+let confettiPieces = [];
+function spawnConfetti(x,y){ confettiPieces = confettiPieces.concat(Array.from({length:60}).map(()=>{ return { x: x + (Math.random()*40-20), y: y + (Math.random()*10-20), vx: -4 + Math.random()*8, vy: -10 + Math.random()*4, r: 4+Math.random()*6, rot: Math.random()*Math.PI*2, vr: -0.1 + Math.random()*0.2, color: ['#ff7fb0','#ffd6ea','#ffe9d1','#ff4f88'][Math.floor(Math.random()*4)], life: 60 + Math.floor(Math.random()*40) }; })); }
+function updateConfetti(){ cc.clearRect(0,0,confettiCanvas.width,confettiCanvas.height); confettiPieces.forEach((p,i)=>{ p.vy += 0.35; p.x += p.vx; p.y += p.vy; p.rot += p.vr; p.life--; cc.save(); cc.translate(p.x,p.y); cc.rotate(p.rot); cc.fillStyle = p.color; cc.fillRect(-p.r/2, -p.r/2, p.r, p.r*1.8); cc.restore(); }); confettiPieces = confettiPieces.filter(p=>p.life>0 && p.y < confettiCanvas.height+200); requestAnimationFrame(updateConfetti); }
+requestAnimationFrame(updateConfetti);
+
+/* Envelope open animation */
+function animateFlap(open=true){
+  const flap = envelopeSVG.querySelector('#flap');
+  const seal = envelopeSVG.querySelector('#seal');
+  if(open){
+    flap.style.transition = 'transform .9s cubic-bezier(.2,.95,.28,1)';
+    flap.style.transformOrigin = '120px 18px';
+    flap.style.transform = 'translateY(-8px) rotateX(180deg) translateZ(0)';
+    seal.style.transition = 'transform .6s ease .15s, opacity .6s ease';
+    seal.style.transform = 'translate(96px,14px) scale(0.01)';
+    seal.style.opacity = '0';
+  } else {
+    flap.style.transform = '';
+    seal.style.transform = '';
+    seal.style.opacity = '1';
+  }
+}
+
+/* Reveal typing */
+function revealText(el, text){
+  el.innerText = '';
+  const chars = text.split('');
+  let idx=0;
+  const step = ()=>{
+    if(idx<chars.length){
+      el.innerText += chars[idx++];
+      let delay = 10 + Math.random()*20;
+      if(/[.,\n]/.test(chars[idx-1])) delay += 60;
+      setTimeout(step, delay);
+    }
+  };
+  step();
+}
+
+/* Audio control helpers */
+function stopAll(){
+  [a1,a2,a3].forEach(a=>{
+    try{ a.pause(); a.currentTime = 0; }catch(e){}
+  });
+}
+function playAudioFor(part){
+  stopAll();
+  let target = part===1? a1 : part===2? a2 : a3;
+  currentAudio = target;
+  target.volume = 0.92;
+  target.play().catch(()=>{ /* autoplay blocked; user must tap */ });
+  playing = true;
+  updateMusicIcon();
+  return target;
+}
+
+function updateMusicIcon(){
+  const svg = musicBtn.querySelector('svg');
+  svg.innerHTML = '';
+  if(playing){
+    svg.innerHTML = '<rect x="5" y="5" width="4" height="14" rx="1" fill="#ff4f88"/><rect x="14" y="5" width="4" height="14" rx="1" fill="#ff4f88"/>';
+  } else {
+    svg.innerHTML = '<path d="M6 5 L18 12 L6 19 Z" fill="#ff4f88"/>';
+  }
+}
+musicBtn.addEventListener('click', ()=>{
+  if(currentAudio && !currentAudio.paused){ currentAudio.pause(); playing=false; updateMusicIcon(); }
+  else if(currentAudio){ currentAudio.play().then(()=>{ playing=true; updateMusicIcon(); }).catch(()=>{ playing=false; updateMusicIcon(); }); }
+});
+
+/* Main sequences */
+function openPart1(){
+  animateFlap(true);
+  setTimeout(()=>{ const rect = envelopeSVG.getBoundingClientRect(); const x = rect.left + rect.width/2 - document.getElementById('stage').getBoundingClientRect().left; const y = rect.top - document.getElementById('stage').getBoundingClientRect().top + 24; spawnConfetti(x,y); }, 700);
+  setTimeout(()=>{ letter1.classList.add('show'); revealText(document.getElementById('letterText1'), document.getElementById('letterText1').innerText); playAudioFor(1); }, 780);
+}
+
+function openPart2(){
+  letter2.classList.add('show');
+  revealText(document.getElementById('letterText2'), document.getElementById('letterText2').innerText);
+  spawnConfetti(particlesCanvas.width/2, 80);
+  playAudioFor(2);
+  letter2.scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+function openPart3(){
+  letter3.classList.add('show');
+  revealText(document.getElementById('letterText3'), document.getElementById('letterText3').innerText);
+  spawnConfetti(particlesCanvas.width/2, 80);
+  playAudioFor(3);
+  letter3.scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+/* bindings */
+document.getElementById('openEnvelopeBtn').addEventListener('click', ()=>{
+  document.getElementById('envelopeSVG').scrollIntoView({behavior:'smooth', block:'center'});
+  setTimeout(openPart1, 600);
+});
+document.getElementById('openBtn').addEventListener('click', openPart1);
+document.getElementById('toPart2').addEventListener('click', (e)=>{ e.preventDefault(); openPart2(); });
+document.getElementById('toPart3').addEventListener('click', (e)=>{ e.preventDefault(); openPart3(); });
+document.getElementById('finishBtn').addEventListener('click', (e)=>{ e.preventDefault(); alert('All done — love you Gagan 💗'); });
+
+/* try autoplay briefly then stop (improves likelihood of user-gesture playback) */
+function tryAutoPlayAudio(){
+  playAudioFor(1);
+  setTimeout(()=>{ if(currentAudio){ currentAudio.pause(); currentAudio.currentTime=0; playing=false; updateMusicIcon(); } }, 600);
+}
+tryAutoPlayAudio();
+
+/* simple breathing micro-interaction */
+setInterval(()=> {
+  document.querySelector('.card').animate([{transform:'scale(1)'},{transform:'scale(1.01)'},{transform:'scale(1)'}], {duration:4200, iterations:1});
+}, 4200);
+
+/* accessibility: keyboard open */
+document.addEventListener('keydown', (e)=>{
+  if(e.key === 'Enter' || e.key === ' '){
+    openPart1();
+  }
+});
+</script>
+</body>
+</html>
